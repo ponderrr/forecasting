@@ -1,0 +1,62 @@
+============================================================
+M5 FORECASTING SYSTEM - RESULTS SUMMARY
+============================================================
+
+MODEL PERFORMANCE:
+------------------------------
+LIGHTGBM:
+  RMSE: 7.4279
+  MAE: 4.6404
+  MAPE: 55.05%
+  Directional Accuracy: 65.90%
+  WRMSSE: 2.7587
+
+XGBOOST:
+  RMSE: 7.7770
+  MAE: 4.8008
+  MAPE: 57.96%
+  Directional Accuracy: 65.28%
+  WRMSSE: 2.9956
+
+CATBOOST:
+  RMSE: 7.6095
+  MAE: 4.7752
+  MAPE: 56.39%
+  Directional Accuracy: 63.70%
+  WRMSSE: 2.8205
+
+PROPHET:
+  RMSE: 102.1950
+  MAE: 66.6430
+  MAPE: 491.66%
+  Directional Accuracy: 50.91%
+  WRMSSE: 27.2925
+
+ENSEMBLE:
+  RMSE: 7.3869
+  MAE: 4.6289
+  MAPE: 54.34%
+  Directional Accuracy: 65.98%
+  WRMSSE: 2.7438
+
+BEST PERFORMING MODEL: ENSEMBLE
+
+ENSEMBLE IMPROVEMENT: 0.55% over best individual model
+
+PERFORMANCE BY VOLUME TIER:
+------------------------------
+LOW VOLUME TIER:
+  Best Model: ENSEMBLE
+  Best RMSE: 4.6647
+
+MEDIUM VOLUME TIER:
+  Best Model: ENSEMBLE
+  Best RMSE: 6.7618
+
+HIGH VOLUME TIER:
+  Best Model: ENSEMBLE
+  Best RMSE: 9.8064
+
+============================================================
+END OF SUMMARY
+============================================================

@@ -1,0 +1,75 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyc
+
+# Virtual environment
+m5forecast_env/
+venv/
+.venv/
+env/
+
+# Data files (too large for GitHub)
+data/raw/
+data/processed/
+data/features/
+data/weekly/*.parquet
+*.csv
+*.parquet
+
+# Keep sample data for demonstration
+!data/sample/
+
+# Model files (too large)
+models/
+*.pkl
+*.joblib
+*.h5
+
+# Checkpoints
+checkpoints/
+*.checkpoint
+
+# Optuna
+optuna_results/
+*.db
+
+# CatBoost
+catboost_info/
+
+# Instructions/Prompts (internal use only)
+instructions/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Keep outputs for showcase
+!outputs/weekly/visualizations/
+!outputs/weekly/*.csv
+
+# But ignore large output files
+outputs/weekly/*.parquet
+outputs/forecasts/
+outputs/metrics/
