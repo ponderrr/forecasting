@@ -1,0 +1,76 @@
+============================================================
+M5 FORECASTING REBUILD - EVALUATION REPORT
+============================================================
+
+DATASET SUMMARY
+----------------------------------------
+Total predictions: 30,000
+Products evaluated: 500
+Validation weeks: 60
+
+AGGREGATE METRICS (ALL PREDICTIONS)
+----------------------------------------
+RMSE:                 42.2100
+MAE:                  25.5780
+MAPE:                 68.83%
+SMAPE:                45.24%
+Directional Accuracy: 38.68%
+R²:                   0.8204
+Bias:                 -1.4691
+
+PER-PRODUCT METRIC DISTRIBUTION
+----------------------------------------
+RMSE:
+  Mean: 34.6657
+  Std:  24.1067
+  Min:  7.3726
+  Max:  221.0225
+  P25:  19.3966
+  P50:  27.3184
+  P75:  43.2599
+
+MAE:
+  Mean: 25.5780
+  Std:  18.0078
+  Min:  5.1945
+  Max:  169.6343
+  P25:  14.1592
+  P50:  20.2065
+  P75:  31.1240
+
+MAPE:
+  Mean: 72.7275
+  Std:  141.3344
+  Min:  11.4188
+  Max:  1593.0368
+  P25:  23.4033
+  P50:  32.4306
+  P75:  53.5180
+
+DIRECTIONAL_ACCURACY:
+  Mean: 38.2644
+  Std:  8.4382
+  Min:  20.3390
+  Max:  72.8814
+  P25:  32.2034
+  P50:  37.2881
+  P75:  44.0678
+
+R2:
+  Mean: 0.3103
+  Std:  0.2730
+  Min:  -0.8584
+  Max:  0.8716
+  P25:  0.1292
+  P50:  0.3303
+  P75:  0.5153
+
+QUALITY ASSESSMENT
+----------------------------------------
+Directional Accuracy (38.7%): NEEDS IMPROVEMENT - Near random guessing
+R² (0.8204): GOOD - Explains significant variance
+
+============================================================
+Note: These are HONEST metrics without data leakage.
+Intermittent demand forecasting is inherently difficult.
+============================================================

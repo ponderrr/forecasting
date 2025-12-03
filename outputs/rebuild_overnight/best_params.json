@@ -1,0 +1,19 @@
+{
+  "objective": "regression",
+  "metric": "rmse",
+  "boosting_type": "gbdt",
+  "verbose": -1,
+  "random_state": 42,
+  "n_jobs": -1,
+  "num_leaves": 73,
+  "max_depth": 9,
+  "learning_rate": 0.03775335982715119,
+  "n_estimators": 1949,
+  "min_child_samples": 79,
+  "feature_fraction": 0.7614149664413137,
+  "bagging_fraction": 0.6673426717144991,
+  "bagging_freq": 3,
+  "lambda_l1": 2.839488755441755e-07,
+  "lambda_l2": 1.435393164432998,
+  "device": "gpu"
+}

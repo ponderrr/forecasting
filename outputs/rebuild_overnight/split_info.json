@@ -1,0 +1,10 @@
+{
+  "train_rows": 107000,
+  "val_rows": 30000,
+  "train_products": 500,
+  "val_products": 500,
+  "train_weeks": 214,
+  "val_weeks": 60,
+  "split_type": "80/20",
+  "leakage_free": true
+}

@@ -1,0 +1,23 @@
+{
+  "timestamp": "2025-12-03T00:18:47.908588",
+  "duration_seconds": 247.28050875663757,
+  "duration_formatted": "0h 4m 7s",
+  "aggregate_metrics": {
+    "rmse": 42.20997810181838,
+    "mae": 25.57799924351741,
+    "mape": 68.83303366678741,
+    "directional_accuracy": 38.68128937631254,
+    "r2": 0.8204097393871792,
+    "bias": -1.46910687320984,
+    "smape": 45.24458222897004,
+    "n_predictions": 30000,
+    "n_products": 500,
+    "val_weeks": 60
+  },
+  "n_products": 500,
+  "n_predictions": 30000,
+  "feature_columns": 34,
+  "output_dir": "C:\\Users\\mrfro\\forecasting\\outputs\\rebuild_overnight",
+  "slides_generated": 5,
+  "status": "SUCCESS"
+}
